@@ -1,0 +1,21 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\29622\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.17.0
+2 info using node@v24.17.0
+3 silly config load:file:C:\Users\29622\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\Projects\selfweb\.npmrc
+5 silly config load:file:C:\Users\29622\.npmrc
+6 silly config load:file:C:\Users\29622\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\Projects\selfweb\.npm-cache\_logs\2026-07-11T10_25_21_215Z-
+10 verbose logfile D:\Projects\selfweb\.npm-cache\_logs\2026-07-11T10_25_21_215Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest three@^0.178.0
+15 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 11952ms
+17 http fetch GET 200 https://registry.npmjs.org/three 76465ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/three set size:undefined disposed:false
+19 silly fetch manifest vite@^7.0.4
+20 silly packumentCache full:https://registry.npmjs.org/vite cache-miss

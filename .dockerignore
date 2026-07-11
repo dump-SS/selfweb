@@ -1,0 +1,7 @@
+node_modules
+.npm-cache
+.git
+src
+assets
+README.md
+package.json

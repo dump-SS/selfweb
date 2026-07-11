@@ -1,0 +1,51 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Users\29622\AppData\Roaming\npm\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.17.0
+2 info using node@v24.17.0
+3 silly config load:file:C:\Users\29622\AppData\Roaming\npm\node_modules\npm\npmrc
+4 silly config load:file:D:\Projects\selfweb\.npmrc
+5 silly config load:file:C:\Users\29622\.npmrc
+6 silly config load:file:C:\Users\29622\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".\\.npm-cache"
+9 verbose logfile logs-max:10 dir:D:\Projects\selfweb\.npm-cache\_logs\2026-07-11T10_27_39_094Z-
+10 verbose logfile D:\Projects\selfweb\.npm-cache\_logs\2026-07-11T10_27_39_094Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest three@^0.178.0
+15 silly packumentCache full:https://registry.npmjs.org/three cache-miss
+16 http cache https://registry.npmjs.org/three 13ms (cache hit)
+17 silly packumentCache full:https://registry.npmjs.org/three set size:933563 disposed:false
+18 silly fetch manifest vite@^7.0.4
+19 silly packumentCache full:https://registry.npmjs.org/vite cache-miss
+20 silly placeDep ROOT three@0.178.0 OK for: contradictory-seeker-archive@0.1.0 want: ^0.178.0
+21 silly placeDep ROOT vite@ OK for: contradictory-seeker-archive@0.1.0 want: ^7.0.4
+22 verbose type system
+23 verbose stack FetchError: Invalid response body while trying to fetch https://registry.npmjs.org/vite: read ECONNRESET
+23 verbose stack     at C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\body.js:174:15
+23 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+23 verbose stack     at async Response.json (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\minipass-fetch\lib\body.js:75:17)
+23 verbose stack     at async RegistryFetcher.packument (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\pacote\lib\registry.js:98:25)
+23 verbose stack     at async RegistryFetcher.manifest (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\pacote\lib\registry.js:128:23)
+23 verbose stack     at async #fetchManifest (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1319:20)
+23 verbose stack     at async #nodeFromEdge (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:1140:19)
+23 verbose stack     at async #buildDepStep (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:984:15)
+23 verbose stack     at async Arborist.buildIdealTree (C:\Users\29622\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\build-ideal-tree.js:179:7)
+23 verbose stack     at async Promise.all (index 1)
+24 error code ECONNRESET
+25 error syscall read
+26 error errno ECONNRESET
+27 error network Invalid response body while trying to fetch https://registry.npmjs.org/vite: read ECONNRESET
+28 error network This is a problem related to network connectivity.
+28 error network In most cases you are behind a proxy or have bad network settings.
+28 error network
+28 error network If you are behind a proxy, please make sure that the 'proxy' config is set properly.  See: 'npm help config'
+29 silly unfinished npm timer reify 1783765659978
+30 silly unfinished npm timer reify:loadTrees 1783765659979
+31 verbose cwd D:\Projects\selfweb
+32 verbose os Windows_NT 10.0.26200
+33 verbose node v24.17.0
+34 verbose npm  v11.17.0
+35 verbose exit 1
+36 verbose code 1
+37 error A complete log of this run can be found in: D:\Projects\selfweb\.npm-cache\_logs\2026-07-11T10_27_39_094Z-debug-0.log

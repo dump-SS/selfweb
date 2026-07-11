@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="矛盾的求索者 INTJ：以数字二元论与 The Archive 地层档案呈现假设、系统日志与发掘痕迹。"
+    />
+    <title>矛盾的求索者 | The Archive</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="intro-overlay" aria-hidden="true">
+      <div class="intro-sheet"></div>
+      <div class="intro-laser"></div>
+      <div class="intro-burn"></div>
+    </div>
+
+    <canvas id="hologram-layer" aria-hidden="true"></canvas>
+    <canvas id="particle-layer" aria-hidden="true"></canvas>
+
+    <header class="site-header" aria-labelledby="site-title">
+      <nav class="site-nav" aria-label="主导航">
+        <a class="brand-mark ui-control" href="#top" aria-label="dumpSS">dumpSS</a>
+        <div class="nav-links">
+          <a class="ui-control" href="#profile">Profile</a>
+          <a class="ui-control" href="#archive">Hypothesis</a>
+          <a class="ui-control" href="#logs">System Log</a>
+          <a class="ui-control" href="#excavation">Excavation</a>
+        </div>
+        <button
+          class="theme-toggle ui-control"
+          id="theme-toggle"
+          type="button"
+          aria-label="切换到黑夜模式"
+          aria-pressed="false"
+        >
+          <svg class="theme-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.7 6.7 0 0 0 9.8 9.8Z" />
+          </svg>
+        </button>
+      </nav>
+
+      <section id="top" class="hero-shell">
+        <p class="hand-note">A contradictory seeker maps order with controlled fracture.</p>
+        <h1 id="site-title">矛盾的求索者</h1>
+        <p class="hero-copy">
+          宋熙闻 / Jason，高一在读的前端开发与氛围编程学习者。一半在羊皮纸上归档品牌与视觉实践，一半在发光网格中拆解
+          Vibe Coding、交互原型与沉浸式网页系统。
+        </p>
+        <div class="hero-actions" aria-label="站点摘要">
+          <a class="primary-link ui-control" href="#archive">Open The Archive</a>
+          <a class="system-chip ui-control" href="https://github.com/dump-SS" target="_blank" rel="noreferrer">GitHub / dump-SS</a>
+          <a class="system-chip ui-control" href="https://x.com/RaveSkyer" target="_blank" rel="noreferrer">X / RaveSkyer</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="profile" class="content-band profile-band" aria-labelledby="profile-title">
+        <div class="section-heading">
+          <p class="hand-note">Identity Dossier / Personal Strata</p>
+          <h2 id="profile-title">个人简介</h2>
+        </div>
+        <div class="profile-layout">
+          <article class="profile-card torn-panel">
+            <p class="profile-kicker">Jason · dumpSS · INTJ</p>
+            <h3>把快速学习、前端交互和品牌视觉放进同一个实验场。</h3>
+            <p>
+              来自辽宁抚顺的高中学生，零基础自学编程，关注网页架构、前端交互、沉浸式体验设计与从 0 到 1 的视觉系统落地。
+              当前方法论是以项目驱动学习：先把模糊想法做成可操作原型，再用界面、动效和叙事检验它是否成立。
+            </p>
+            <div class="profile-links" aria-label="外部链接">
+              <a class="primary-link ui-control" href="https://github.com/dump-SS" target="_blank" rel="noreferrer">Open GitHub</a>
+              <a class="primary-link ui-control" href="https://x.com/RaveSkyer" target="_blank" rel="noreferrer">Open X</a>
+            </div>
+          </article>
+
+          <aside class="profile-log torn-panel" aria-label="个人档案摘要">
+            <dl>
+              <div>
+                <dt>Status</dt>
+                <dd>清原高中 · 高一在读 · 理科方向</dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>HTML / CSS / JavaScript / Node.js 基础 / React 深入中 / Vue 学习中</dd>
+              </div>
+              <div>
+                <dt>Design</dt>
+                <dd>品牌视觉、Logo、菜单、海报、室内导向、社交媒体物料与活动运营</dd>
+              </div>
+              <div>
+                <dt>Signal</dt>
+                <dd>Vibe Coding 黑客松独立开发，36 小时完成可交互原型并获得 188 美元 Token 奖项</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="document-shelf" aria-label="PDF 档案">
+          <a class="document-link ui-control" href="./assets/Jason.pdf" target="_blank" rel="noreferrer">
+            <span>Curriculum Vitae</span>
+            <strong>Jason.pdf</strong>
+          </a>
+          <a class="document-link ui-control" href="./assets/dumpss.pdf" target="_blank" rel="noreferrer">
+            <span>Portfolio</span>
+            <strong>dumpss.pdf</strong>
+          </a>
+        </div>
+      </section>
+
+      <section id="archive" class="content-band archive-band" aria-labelledby="archive-title">
+        <div class="section-heading">
+          <p class="hand-note">The Archive / Strata 00-05</p>
+          <h2 id="archive-title">地层档案</h2>
+        </div>
+        <div id="archive-grid" class="archive-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="logs" class="content-band log-band" aria-labelledby="logs-title">
+        <div class="section-heading compact">
+          <h2 id="logs-title">ＳＹＳＴＥＭ　ＬＯＧ</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-07-11T08:40:00+08:00">2026-07-11 08:40 CST</time>
+            <span>假设：一个高中生的学习路径可以被项目压缩、点燃，并在 36 小时内生成可演示原型。</span>
+          </li>
+          <li>
+            <time datetime="2026-07-11T09:15:00+08:00">2026-07-11 09:15 CST</time>
+            <span>证据：Vibe Coding 黑客松、Educator 原型、汉堡店 VI 系统共同构成跨学科样本。</span>
+          </li>
+          <li>
+            <time datetime="2026-07-11T10:05:00+08:00">2026-07-11 10:05 CST</time>
+            <span>修订：把个人网站从抽象人格档案扩展为可下载 CV、作品集与公开链接入口。</span>
+          </li>
+        </ol>
+      </section>
+
+    </main>
+
+    <footer id="excavation" class="site-footer" aria-label="Excavation note">
+      <p>Excavation Protocol / 发掘方式：纸质表层保存语境，数字底层暴露结构；交互剖面由 Enter 或 Space 打开。</p>
+    </footer>
+
+    <script defer src="./main.js"></script>
+  </body>
+</html>

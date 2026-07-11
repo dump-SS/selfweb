@@ -1,0 +1,98 @@
+@import "./variables.css";
+
+#hologram-layer,
+#particle-layer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#hologram-layer {
+  z-index: -1;
+  opacity: 0.34;
+}
+
+#particle-layer {
+  z-index: 40;
+}
+
+body.low-performance #hologram-layer {
+  display: none;
+}
+
+body.low-performance::after {
+  /* CSS fallback grid keeps the digital dualism cue when the animated canvas is disabled. */
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  content: "";
+  opacity: 0.18;
+  background:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(circle at center, #000, transparent 76%);
+}
+
+body[data-theme="night"].low-performance::after {
+  opacity: 0.24;
+}
+
+.archive-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  content: "";
+  opacity: 0;
+  background:
+    radial-gradient(circle at var(--cut-x, 50%) var(--cut-y, 50%), rgba(73, 246, 211, 0.34), transparent 26%),
+    linear-gradient(120deg, transparent, rgba(73, 246, 211, 0.16), transparent);
+  transition: opacity 160ms ease;
+}
+
+.archive-card.is-open::after,
+.archive-card:hover::after {
+  opacity: 1;
+}
+
+.archive-card.css-particles .cut-glow::before,
+.archive-card.css-particles .cut-glow::after {
+  position: absolute;
+  inset: 44%;
+  content: "";
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow:
+    22px -18px 0 rgba(73, 246, 211, 0.78),
+    -26px 14px 0 rgba(73, 246, 211, 0.62),
+    36px 26px 0 rgba(184, 77, 53, 0.72),
+    -34px -24px 0 rgba(73, 246, 211, 0.45);
+  animation: css-particle-spill 720ms ease-out forwards;
+}
+
+.archive-card.css-particles .cut-glow::after {
+  transform: rotate(75deg);
+}
+
+@keyframes css-particle-spill {
+  from {
+    opacity: 1;
+    transform: scale(0.2);
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hologram-layer,
+  #particle-layer {
+    display: none;
+  }
+}
