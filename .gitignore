@@ -1,0 +1,8 @@
+# Agent workspace memory
+.workbuddy/
+
+# npm cache
+.npm-cache/
+
+# Temporary files
+tmp/
